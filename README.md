@@ -84,4 +84,4 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+Thus the experiment was verified and studied
